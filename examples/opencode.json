@@ -1,0 +1,18 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "vela": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Vela Gateway",
+      "options": {
+        "baseURL": "http://127.0.0.1:8377/v1",
+        "apiKey": "{env:VELA_API_KEY}"
+      },
+      "models": {
+        "deepseek/deepseek-v4.1-flash": {},
+        "z-ai/glm-5.3": {},
+        "moonshotai/kimi-k3.1-pro": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in the gateway does not work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report. Please never paste your OpenRouter key or a local vl- key; remove them from logs first.
+  - type: input
+    id: version
+    attributes:
+      label: Gateway version
+      description: Output of `vela --version`
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and Node.js version
+      placeholder: macOS 15, Node.js 22.11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you ran
+      description: The commands or the request, step by step
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Error messages, the gateway's request line, or lines from ~/.vela/gateway.log
+      render: text
+    validations:
+      required: true

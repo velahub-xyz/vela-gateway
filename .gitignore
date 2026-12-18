@@ -1,0 +1,5 @@
+node_modules/
+.vela/
+.vela-dev/
+*.log
+.DS_Store

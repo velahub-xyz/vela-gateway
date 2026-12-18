@@ -1,0 +1,43 @@
+{
+  "name": "vela-gateway",
+  "version": "1.2.0",
+  "description": "Your own AI router: one local OpenAI- and Anthropic-compatible endpoint for every model on the market, routed through OpenRouter with your own key.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "vela": "vela.mjs"
+  },
+  "scripts": {
+    "start": "node vela.mjs start",
+    "test": "node --test test/gateway.test.mjs"
+  },
+  "files": [
+    "vela.mjs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/velahub-xyz/vela-gateway.git"
+  },
+  "homepage": "https://github.com/velahub-xyz/vela-gateway#readme",
+  "bugs": {
+    "url": "https://github.com/velahub-xyz/vela-gateway/issues"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "gateway",
+    "openrouter",
+    "openai",
+    "anthropic",
+    "claude",
+    "router",
+    "robinhood-chain",
+    "usdg"
+  ]
+}

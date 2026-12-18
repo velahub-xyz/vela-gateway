@@ -1,0 +1,10 @@
+# Add to ~/.codex/config.toml, then: export VELA_API_KEY=vl-...
+# Or skip this file and run:  vela codex -m openai/gpt-6.2-sol
+model = "openai/gpt-6.2-sol"
+model_provider = "vela"
+
+[model_providers.vela]
+name = "Vela"
+base_url = "http://127.0.0.1:8377/v1"
+env_key = "VELA_API_KEY"
+wire_api = "responses"
