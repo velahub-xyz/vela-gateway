@@ -1,6 +1,6 @@
 # Commands
 
-Every command of `vela`, version 1.1.0. Run `vela help` to see the same list in your terminal.
+Every command of `vela`, version 1.2.0. Run `vela help` to see the same list in your terminal.
 
 <p align="center"><img src="images/term-help.png" alt="vela help" width="100%"></p>
 

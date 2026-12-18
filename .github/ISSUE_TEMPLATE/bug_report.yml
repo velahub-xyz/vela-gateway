@@ -10,7 +10,7 @@ body:
     attributes:
       label: Gateway version
       description: Output of `vela --version`
-      placeholder: 1.1.0
+      placeholder: 1.2.0
     validations:
       required: true
   - type: input
