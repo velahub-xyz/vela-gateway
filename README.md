@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://github.com/velahub-xyz/vela-gateway/actions/workflows/ci.yml"><img src="https://github.com/velahub-xyz/vela-gateway/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b8912f" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/node-%E2%89%A518-b8912f" alt="Node.js 18 or newer">
-  <img src="https://img.shields.io/badge/dependencies-0-b8912f" alt="No dependencies">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-9a9ba7" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/node-%E2%89%A518-9a9ba7" alt="Node.js 18 or newer">
+  <img src="https://img.shields.io/badge/dependencies-0-9a9ba7" alt="No dependencies">
 </p>
 
 # Vela Gateway
